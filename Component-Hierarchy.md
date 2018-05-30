@@ -10,7 +10,9 @@
   - HomeLink
   - CollectionLink
   - Search Bar Dropdown
-    - Search List
+    - SearchIndexContainer
+      - SearchIndex
+        - SearchIndex Item
   - TryProLink
   - Upload Link
   - User Dropdown
@@ -22,13 +24,17 @@
 ## Main Component
 * Main Component
   - Main Section
-    - Songs List
-      - Songs List Item
-  - SideBar
-    - Sidebar List
-    - Sidebar List Item
+    - SongIndex Container
+      - SongIndex
+        - SongsIndexItem
+  - SideBar Container
+    - SidebarList
+    - SidebarList Item
 ## Media Player
 * Media Player 
   - buttons ul 
   - progress bar 
   - media info
+## Forms
+  - FormContainer
+    - Form
