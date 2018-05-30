@@ -1,20 +1,21 @@
-## Start Screen
-* Landing page
+
+## Landing page
+
 [[images/Home.png]]
-* Login Form
+## Login Form
 [[images/Sign In.png]]
-* Sign up Form
+## Sign up Form
 [[images/Create account.png]]
-* User show Page
+## User show Page
 [[images/User page home.png]]
-* Search Drop Down
+## Search Drop Down
 [[images/Search dropdown.png]]
-* User Drop Down
+## User Drop Down
 [[images/User dropdown.png]]
-* Track Show page
+## Track Show page
 [[images/Track Show Page.png]]
-* Create Song Page
+## Create Song Page
 [[images/Create page.png]]
-* Update Song Page
-[[images/Update page.png]]
+## Update Song Page
+[[images/Update Page.png]]
 
