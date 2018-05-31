@@ -1,46 +1,46 @@
-{ 
- `entities: {`
-   `songs: {`
-     `3: {`
-       id: 3,
-       title: 'God's Plan',
-       artist: 'Drake',
-       year: '2018',
-       user_id: 1,
-       comment_ids: [5,6]
+    { 
+     entities: {
+       songs: {
+         3: {
+           id: 3,
+           title: 'God's Plan',
+           artist: 'Drake',
+           year: '2018',
+           user_id: 1,
+           comment_ids: [5,6]
+           }
        }
-   }
-   users: {
-     1: {
-       id: 1, 
-       username: 'therealmeyer',
-       profile_image_url: 'profileimage.com',
-       header_image_url: 'headerimage.com',
+       users: {
+         1: {
+           id: 1, 
+           username: 'therealmeyer',
+           profile_image_url: 'profileimage.com',
+           header_image_url: 'headerimage.com',
+         }
+       }
+       comments: {
+         5: { 
+           id: 5,
+           body: 'comment',
+           song_id: 3,
+           user_id: 1,
+         }
+       }
      }
-   }
-   comments: {
-     5: { 
-       id: 5,
-       body: 'comment',
-       song_id: 3,
-       user_id: 1,
+     ui: {
+       loading: true/false
+     },
+     errors: {
+       login: ["Incorrect username/password combination"],
+       uploadForm: ["Invalid format"]
      }
-   }
- }
- ui: {
-   loading: true/false
- },
- errors: {
-   login: ["Incorrect username/password combination"],
-   uploadForm: ["Invalid format"]
- }
- session: {
-   currentUser: {
-     id: 1,
-     username: 'therealmeyer',
-     profile_image_url: 'profileimage.com',
-     header_image_url: 'headerimage.com'
-   }
- }
-}
+     session: {
+       currentUser: {
+         id: 1,
+         username: 'therealmeyer',
+         profile_image_url: 'profileimage.com',
+         header_image_url: 'headerimage.com'
+       }
+     }
+    }
      
