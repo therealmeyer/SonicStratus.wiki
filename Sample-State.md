@@ -6,6 +6,7 @@
            title: 'God's Plan',
            artist: 'Drake',
            year: '2018',
+           album_image_url: 'album.com',
            user_id: 1,
            comment_ids: [5,6]
            }
