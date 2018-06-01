@@ -1,1 +1,3 @@
-routes
+## Frontend Routes
+*    /login
+*    /signup
