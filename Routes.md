@@ -1,3 +1,3 @@
 ## Frontend Routes
-*    /login
-*    /signup
+*    `/login`
+*    `/signup`
