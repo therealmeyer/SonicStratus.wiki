@@ -31,7 +31,7 @@
        loading: true/false
      },
      errors: {
-       login: ["Incorrect username/password combination"],
+       session: ["Incorrect username/password combination"],
        uploadForm: ["Invalid format"]
      }
      session: {
