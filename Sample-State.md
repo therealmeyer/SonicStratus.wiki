@@ -4,7 +4,6 @@
          3: {
            id: 3,
            title: 'God's Plan',
-           artist: 'Drake',
            year: '2018',
            album_image_url: 'album.com',
            user_id: 1,
@@ -14,7 +13,7 @@
        users: {
          1: {
            id: 1, 
-           username: 'therealmeyer',
+           username: 'drake',
            profile_image_url: 'profileimage.com',
            header_image_url: 'headerimage.com',
          }
