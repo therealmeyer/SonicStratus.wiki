@@ -6,6 +6,7 @@
 |password_digest|string|not null|
 |session_token|string|not null|
 |profile_image_url|string| |
+|header_image_url|string| |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 ## Songs
@@ -14,7 +15,8 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign_key|
 |title|string|not null|
-|artist|string|not null|
+|description|text| |
+|genre|string|not null|
 |album_image_url|string|not null|
 |year|string|not null|
 |created_at|datetime|not null|
