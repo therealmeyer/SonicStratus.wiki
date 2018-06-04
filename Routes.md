@@ -20,5 +20,5 @@
 * POST `/api/comments` - add comment
 * DELETE `/api/comments/:comment_id` - destroy comment
 ## `session`
-* POST /api/session/ - Log user in.
-* DELETE /api/session/ - Log user out.
+* POST `/api/session/` - Log user in.
+* DELETE `/api/session/` - Log user out.
