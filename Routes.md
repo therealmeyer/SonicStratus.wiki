@@ -12,7 +12,7 @@
 * GET `/api/users` - get all users
 * POST `/api/users` - new user
 ## `tracks`
-* GET `/api/tracks` - returns all tracks
+* GET `/api/:user_id/tracks` - returns all tracks for a user
 * POST `/api/tracks`- creates track
 * PATCH `/api/tracks/:track_id` - edit track
 * DELETE `/api/tracks/:track_id` - destroy track
