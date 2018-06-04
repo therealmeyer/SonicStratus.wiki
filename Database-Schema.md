@@ -1,4 +1,4 @@
-## Users
+`Users`
 |column name|data type| details|
 |:---|:---:|:---|
 |id|integer|not null, primary key|
@@ -9,7 +9,7 @@
 |header_image_url|string| |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-## Songs
+`Tracks`
 |column name|data type| details|
 |:---|:---:|:---|
 |id|integer|not null, primary key|
@@ -21,13 +21,15 @@
 |year|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* `user_id` references `Users` table
 ## Comments
 |column name|data type| details|
 |:---|:---:|:---|
 |id|integer|not null, primary key|
 |body|string|not null|
-|song_id|integer|not null, indexed, foreign_key|
+|track_id|integer|not null, indexed, foreign_key|
 |user_id|integer|not null, indexed, foreign_key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-
+* `user_id` references `Users` table
+* `track_id` references `Tracks` table
