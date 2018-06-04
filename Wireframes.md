@@ -8,13 +8,17 @@
 *     /
 [[images/Home.png]]
 ## Login Form
+### Components
   - FormContainer
     - Form
+### Route
 *     /login
 [[images/Sign In.png]]
 ## Sign Up Form
+### Components
   - FormContainer
     - Form
+### Route
 *     /signup
 [[images/Create account.png]]
 ## User home Page
