@@ -4,10 +4,11 @@
 [[images/Home.png]]
 ## Login Form
 [[images/Sign In.png]]
-## Sign up Form
+## Sign Up Form
 [[images/Create account.png]]
-## User show Page
-[[images/User page home.png]]
+## User home Page
+[[images/User home page.png]]
+## User Show Page
 ## Search Drop Down
 [[images/Search dropdown.png]]
 ## User Drop Down
