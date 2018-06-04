@@ -1,11 +1,13 @@
 ```javacript
    { 
      entities: {
-       songs: {
+       tracks: {
          3: {
            id: 3,
            title: 'God's Plan',
            year: '2018',
+           description: 'description',
+           genre: 'hip/hop',
            album_image_url: 'album.com',
            user_id: 1,
            comment_ids: [5,6]
@@ -24,7 +26,7 @@
          5: { 
            id: 5,
            body: 'comment',
-           song_id: 3,
+           track_id: 3,
            user_id: 1,
          }
        }
@@ -43,6 +45,11 @@
          profile_image_url: 'profileimage.com',
          header_image_url: 'headerimage.com'
        }
+     }
+     currentTrack: {
+       track_id: 1,
+       current_time: 2:00,
+       playing: true
      }
     }
 ```
