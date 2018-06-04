@@ -9,14 +9,16 @@
 
 ## API Endpoints
 ## `users`
-* GET `/api/users`
-* POST `/api/users`
+* GET `/api/users` - get all users
+* POST `/api/users` - new user
 ## `tracks`
 * GET `/api/tracks` - returns all tracks
 * POST `/api/tracks`- creates track
-* PATCH `/api/tracks/:id` - edit track
-* DELETE `/api/tracks/:id` - destroy track
+* PATCH `/api/tracks/:track_id` - edit track
+* DELETE `/api/tracks/:track_id` - destroy track
 ## `comments`
 * POST `/api/comments` - add comment
-* DELETE `/api/comments` - destroy comment
-
+* DELETE `/api/comments/:comment_id` - destroy comment
+## `session`
+* POST /api/session/ - Log user in.
+* DELETE /api/session/ - Log user out.
