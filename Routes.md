@@ -22,3 +22,5 @@
 ## `session`
 * POST `/api/session/` - Log user in.
 * DELETE `/api/session/` - Log user out.
+## `search`
+* GET `/api/search/?term=<term_to_search>` - get search results
