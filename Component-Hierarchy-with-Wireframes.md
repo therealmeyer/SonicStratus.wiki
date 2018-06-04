@@ -9,6 +9,7 @@
 [[images/Home.png]]
 ## Login Form
 ### Components
+`state: errors`
   - FormContainer
     - Form
 ### Route
@@ -16,6 +17,7 @@
 [[images/Sign In.png]]
 ## Sign Up Form
 ### Components
+`state: errors`
   - FormContainer
     - Form
 ### Route
@@ -23,6 +25,7 @@
 [[images/Create account.png]]
 ## User home Page
 * NavBar
+`state : currentUser`
   - HomeLink
   - CollectionLink
   - Search Bar Dropdown
@@ -34,6 +37,7 @@
   - MessagesLink
   - MiscLink
 * Main Component
+`state: entities: tracks`
   - Main Section
     - SongIndex Container
       - SongIndex
@@ -47,6 +51,7 @@
 ## User Show Page
 *     /users/:userId
 * Main Component
+`state: currentUser`
  - User component 
    - User header
    - User track List Container
@@ -68,8 +73,9 @@
 [[images/User dropdown.png]]
 ## Track Show page
 * Main Component
+`state: tracks, comments`
  - Song Info Component
-  - Waveform Component
+   - Waveform Component
  - Comment Form Component
  - Comment List Container
    - Comment List Component
@@ -77,11 +83,14 @@
 *     /tracks/:trackId
 [[images/Track Show Page.png]]
 ## Create Track Page
+`state: errors`
 * Upload Form Container
   - Upload/Update Form Component
 *     /tracks/new
 [[images/Create page.png]]
 ## Update Song Page
+`state: track, errors`
+
 * Update Form Container
   - Upload/Update Form Component
 *     /tracks/:trackId/edit
