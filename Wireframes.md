@@ -1,20 +1,45 @@
-
+## Functional Hierarchy
+* Root
+  - App
+    - NavBar
+    - Main Component
+    - Media Player
 ## Landing page
 *     /
 [[images/Home.png]]
 ## Login Form
+  - FormContainer
+    - Form
 *     /login
 [[images/Sign In.png]]
 ## Sign Up Form
+  - FormContainer
+    - Form
 *     /signup
 [[images/Create account.png]]
 ## User home Page
 *     /users/stream
 [[images/User home page.png]]
 ## User Show Page
+* NavBar
+  - HomeLink
+  - CollectionLink
+  - Search Bar Dropdown
+  - TryProLink
+  - Upload Link
+  - User Dropdown
+    - User Dropdown List
+  - NotificationsLink 
+  - MessagesLink
+  - MiscLink
+
 *     /users/:userId
 [[images/User showpage.png]]
 ## Search Drop Down
+ - Search Bar Dropdown
+    - SearchIndexContainer
+      - SearchIndex
+        - SearchIndex Item
 [[images/Search dropdown.png]]
 ## User Drop Down
 [[images/User dropdown.png]]
