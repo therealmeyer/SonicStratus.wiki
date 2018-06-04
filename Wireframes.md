@@ -33,10 +33,30 @@
   - NotificationsLink 
   - MessagesLink
   - MiscLink
+* Main Component
+  - Main Section
+    - SongIndex Container
+      - SongIndex
+        - SongsIndexItem
+          - Waveform Component
+  - SideBar Container
+    - SidebarList
+    - SidebarList Item
 *     /users/stream
 [[images/User home page.png]]
 ## User Show Page
 *     /users/:userId
+* Main Component
+ - User component 
+   - User header
+   - User track List Container
+   - User track list 
+     - User track List item
+       - Waveform Component
+ - Sidebar
+   - Suggested Tracks List Container
+   - Suggested Track List
+   - Suggested Track List Item
 [[images/User showpage.png]]
 ## Search Drop Down
  - Search Bar Dropdown
@@ -47,12 +67,23 @@
 ## User Drop Down
 [[images/User dropdown.png]]
 ## Track Show page
+* Main Component
+ - Song Info Component
+  - Waveform Component
+ - Comment Form Component
+ - Comment List Container
+   - Comment List Component
+     - Comment List Item
 *     /tracks/:trackId
 [[images/Track Show Page.png]]
 ## Create Track Page
+* Upload Form Container
+  - Upload/Update Form Component
 *     /tracks/new
 [[images/Create page.png]]
 ## Update Song Page
+* Update Form Container
+  - Upload/Update Form Component
 *     /tracks/:trackId/edit
 [[images/Update Page.png]]
 
