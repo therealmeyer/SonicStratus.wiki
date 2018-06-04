@@ -1,7 +1,7 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
-* `/users/:userId/home`
+* `/stream`
 * `/users/:userId`
 * `/tracks/:trackId`
 * `/tracks/new`
