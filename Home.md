@@ -5,7 +5,7 @@ Welcome to the SonicStratus wiki!
 [SonicStratus Heroku]() (this link doesn't exist yet)
 
 + [MVP List](mvp-list)
-+ [Schema](schema)
++ [Database Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
