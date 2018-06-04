@@ -51,5 +51,5 @@
        current_time: 2:00,
        playing: true
      }
-    }
+   }
 ```
