@@ -9,7 +9,7 @@
 *     /signup
 [[images/Create account.png]]
 ## User home Page
-*     /users/:userId/home
+*     /users/stream
 [[images/User home page.png]]
 ## User Show Page
 *     /users/:userId
