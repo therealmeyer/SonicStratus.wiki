@@ -1,4 +1,4 @@
-`Users`
+## `Users`
 |column name|data type| details|
 |:---|:---:|:---|
 |id|integer|not null, primary key|
@@ -9,7 +9,7 @@
 |header_image_url|string| |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-`Tracks`
+## `Tracks`
 |column name|data type| details|
 |:---|:---:|:---|
 |id|integer|not null, primary key|
@@ -22,7 +22,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * `user_id` references `Users` table
-## Comments
+## `Comments`
 |column name|data type| details|
 |:---|:---:|:---|
 |id|integer|not null, primary key|
