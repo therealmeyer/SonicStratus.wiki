@@ -16,6 +16,7 @@
            username: 'drake',
            profile_image_url: 'profileimage.com',
            header_image_url: 'headerimage.com',
+           song_ids: [2,3]
          }
        }
        comments: {
