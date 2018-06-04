@@ -9,6 +9,7 @@
 |header_image_url|string| |
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* `User has_many :tracks, :comments` 
 ## `Tracks`
 |column name|data type| details|
 |:---|:---:|:---|
@@ -22,6 +23,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * `user_id` references `Users` table
+* `Track belongs_to :user`
 ## `Comments`
 |column name|data type| details|
 |:---|:---:|:---|
@@ -33,3 +35,5 @@
 |updated_at|datetime|not null|
 * `user_id` references `Users` table
 * `track_id` references `Tracks` table
+* `Comment belongs_to :user`
+* `Comment belongs_to :track`
