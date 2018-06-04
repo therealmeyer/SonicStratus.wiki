@@ -22,9 +22,6 @@
 *     /signup
 [[images/Create account.png]]
 ## User home Page
-*     /users/stream
-[[images/User home page.png]]
-## User Show Page
 * NavBar
   - HomeLink
   - CollectionLink
@@ -36,7 +33,9 @@
   - NotificationsLink 
   - MessagesLink
   - MiscLink
-
+*     /users/stream
+[[images/User home page.png]]
+## User Show Page
 *     /users/:userId
 [[images/User showpage.png]]
 ## Search Drop Down
