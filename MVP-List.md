@@ -1,5 +1,5 @@
 Sonic Stratus (SoundCloud Clone) is a social networking music application that allows users to upload, listen, and comment on songs. 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (6/7/2018)
 ### 2. New account creation, login, and guest/demo login (6/7/2018)
 * Users can sign up, sign in, log out
 * Users can use demo login to try the site
