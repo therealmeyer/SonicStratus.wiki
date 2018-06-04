@@ -1,3 +1,4 @@
+Sonic Stratus is a social networking music application that allows users to upload, listen, and comment on songs. 
 ### 1. Hosting on Heroku
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
