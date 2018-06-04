@@ -51,7 +51,7 @@
 ## User Show Page
 *     /users/:userId
 * Main Component
-`state: currentUser`
+`state: currentUser, tracks`
  - User component 
    - User header
    - User track List Container
