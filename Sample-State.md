@@ -49,7 +49,10 @@
      currentTrack: {
        track_id: 1,
        current_time: 2:00,
-       playing: true
+       playing: true,
+       title: 'God's Plan'
+       album_image_url: 'album.com',
+       user_id: 1
      }
    }
 ```
