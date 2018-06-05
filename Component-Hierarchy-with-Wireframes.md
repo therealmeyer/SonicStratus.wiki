@@ -46,6 +46,11 @@
   - SideBar Container
     - SidebarList
     - SidebarList Item
+* Media Player Component
+`state: currentTrack`
+  - buttons ul 
+  - progress bar 
+  - media info
 *     /users/stream
 [[images/User home page.png]]
 ## User Show Page
