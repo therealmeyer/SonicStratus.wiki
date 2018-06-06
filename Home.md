@@ -2,7 +2,7 @@ Welcome to the SonicStratus wiki!
 
 # SonicStratus Proposal
 
-[SonicStratus Heroku]() (this link doesn't exist yet)
+[SonicStratus Heroku](https://sonic-stratus.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
